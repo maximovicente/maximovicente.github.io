@@ -71,7 +71,7 @@ In my 11-year programming journey, I have therefore gone from keeping an organiz
 Well, you use labels, and so does AI. I imagine if you are using someone else's parts cabinet or buying a full one second-hand, you would read the labels first to see if it contains the items you need. In the same manner, if you are looking to deploy AI code, making it *yours* requires that you first read and understand how it works. In large projects, you may not have the time, knowledge, or resources to scrutinize thousands of lines of code at a time, but you should still examine its overarching structure. In this regard, it is helpful that AI already has the tendency to write descriptive comments. Ironically, the very comments I refused to write in my junior dev days have become the labels that allow AI-assisted coding to constitute real engineering instead of borrowed code. The lesson? Whether organizing electrical components or refactoring a repository, good design is a matter of leaving the next builder a clear, easily digestible map of your creation.
 
 <figure style="margin: 2rem auto; text-align: center;">
-<img src="../img/familiar/parts-cabinet.jpg" alt="Organized parts cabinet" style="width: 40%; height: auto; border-radius: 6px;">
+<img src="../img/familiar/parts-cabinet.jpg" alt="Organized parts cabinet" style="width: 100%; height: auto; border-radius: 6px;">
 <figcaption style="margin-top: 0.5rem; font-size: 0.85rem; color: #666;">
 Image by @tanyabarrow, on <a href="https://unsplash.com/">Unsplash</a>.
 </figcaption>
