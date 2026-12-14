@@ -49,31 +49,37 @@ Based on the git log and Cline session logs, what are the maximum time intervals
 
 **Response:**
 
-> I now have both data sources with real timestamps (git commits + Cline session `started_at`/`ended_at`, all in Hawaii local time). Here's the analysis.
-> 
-> ## Maximum work intervals per issue
-> 
-> **Methodology:** For multi-commit branches, the span is **last commit − first commit** (git, exact). For single-commit branches (work committed in one go), git gives only one point, so the window is bounded by the **Cline session(s) active on the commit day** (from each session JSON's `started_at`/`ended_at`). All times are **Hawaii local (UTC‑10)**. These are *upper bounds* on how long the work could have spanned — focused time was less.
-> 
-> | Issue(s) | PR / branch | Work window (Hawaii) | Max interval | Basis |
-> |----------|-------------|----------------------|--------------|-------|
-> | #11, #14, #15, #19 | #22 `elevator-schema` | Nov 12 20:17 → Nov 14 15:11 | **~42.9 h** (1.8 d) | 9 commits |
-> | #20, #26 | #32 `list-page` | Nov 17 12:55 → Nov 19 12:01 | **~47.1 h** (2.0 d) | 2 commits |
-> | #37 | #48 `feature-schema` | Nov 21 09:19 → Nov 21 16:08 | **~6.8 h** | 1 commit (14:43) + 4 Cline sessions that day |
-> | #49, #50, #51, #52, #53, #56 | #62 `rewire-schema` | Nov 22 15:48 → Nov 24 15:41 | **~47.9 h** (2.0 d) | 6 commits |
-> | #64 | #66 `list-redesign` | Nov 28 11:09 → Nov 28 14:48 | **~3.7 h** | 1 commit (14:48) + Cline sessions that day |
-> | #39 | #94 `feature-page` | Dec 8 (session active) → Dec 8 21:03 | **up to ~21 h** (Dec 8) | 1 commit (21:03) + active Cline session |
-> | #101 | #103 `issue-101` | Dec 10 a.m. → Dec 10 12:02 | **~Dec 10 a.m.** | 1 commit (12:02); preceding session ended 11:35 |
-> | #57 | #105 `issue-57` | Dec 10 11:37 → Dec 10 12:30 | **~Dec 10 a.m.** | 1 commit (12:30); session opened 11:37 |
-> 
-> ## Notes on the single-commit rows
-> - **#39 (feature-page):** the commit (Dec 8 21:03) landed inside a long-running Cline session (Dec 7 13:09 → Dec 10 11:35), so the feature-page work sits on Dec 8 within it. "Up to ~21 h" is the wall-clock ceiling to the commit; your focused 6.5 h (3.5 coding + 3 non-coding) sits comfortably inside it.
-> - **#101 / #57:** both committed on Dec 10 within ~30 min of each other, right at a session boundary (11:35 / 12:02 / 12:30). Their windows are tight, which is consistent with their being relatively small pieces (ramps seed data; template cleanup).
-> 
-> ## Caveat worth citing honestly
-> The Cline sessions **overlap** (one session often spanned multiple days/issues), so the single-commit windows are bounded by *session activity on the commit day*, not by a clean per-issue timer. The multi-commit rows (#22, #32, #62) are the cleanest to cite, since they're pure git spans.
-> 
-> **Citable takeaway:** every issue's estimate (a few hours each) falls **well within** its maximum work window — e.g., #37's ~2.6 h estimate vs. a ~6.8 h window, #39's ~6.5 h vs. a ~21 h ceiling — so the estimates are consistent with the actual time you had.
+---
+
+I now have both data sources with real timestamps (git commits + Cline session `started_at`/`ended_at`, all in Hawaii local time). Here's the analysis.
+
+## Maximum work intervals per issue
+
+**Methodology:** For multi-commit branches, the span is **last commit − first commit** (git, exact). For single-commit branches (work committed in one go), git gives only one point, so the window is bounded by the **Cline session(s) active on the commit day** (from each session JSON's `started_at`/`ended_at`). All times are **Hawaii local (UTC‑10)**. These are *upper bounds* on how long the work could have spanned — focused time was less.
+
+| Issue(s) | PR / branch | Work window (Hawaii) | Max interval | Basis |
+|----------|-------------|----------------------|--------------|-------|
+| #11, #14, #15, #19 | #22 `elevator-schema` | Nov 12 20:17 → Nov 14 15:11 | **~42.9 h** (1.8 d) | 9 commits |
+| #20, #26 | #32 `list-page` | Nov 17 12:55 → Nov 19 12:01 | **~47.1 h** (2.0 d) | 2 commits |
+| #37 | #48 `feature-schema` | Nov 21 09:19 → Nov 21 16:08 | **~6.8 h** | 1 commit (14:43) + 4 Cline sessions that day |
+| #49, #50, #51, #52, #53, #56 | #62 `rewire-schema` | Nov 22 15:48 → Nov 24 15:41 | **~47.9 h** (2.0 d) | 6 commits |
+| #64 | #66 `list-redesign` | Nov 28 11:09 → Nov 28 14:48 | **~3.7 h** | 1 commit (14:48) + Cline sessions that day |
+| #39 | #94 `feature-page` | Dec 8 (session active) → Dec 8 21:03 | **up to ~21 h** (Dec 8) | 1 commit (21:03) + active Cline session |
+| #101 | #103 `issue-101` | Dec 10 a.m. → Dec 10 12:02 | **~Dec 10 a.m.** | 1 commit (12:02); preceding session ended 11:35 |
+| #57 | #105 `issue-57` | Dec 10 11:37 → Dec 10 12:30 | **~Dec 10 a.m.** | 1 commit (12:30); session opened 11:37 |
+
+## Notes on the single-commit rows
+
+- **#39 (feature-page):** the commit (Dec 8 21:03) landed inside a long-running Cline session (Dec 7 13:09 → Dec 10 11:35), so the feature-page work sits on Dec 8 within it. "Up to ~21 h" is the wall-clock ceiling to the commit; your focused 6.5 h (3.5 coding + 3 non-coding) sits comfortably inside it.
+- **#101 / #57:** both committed on Dec 10 within ~30 min of each other, right at a session boundary (11:35 / 12:02 / 12:30). Their windows are tight, which is consistent with their being relatively small pieces (ramps seed data; template cleanup).
+
+## Caveat worth citing honestly
+
+The Cline sessions **overlap** (one session often spanned multiple days/issues), so the single-commit windows are bounded by *session activity on the commit day*, not by a clean per-issue timer. The multi-commit rows (#22, #32, #62) are the cleanest to cite, since they're pure git spans.
+
+**Citable takeaway:** every issue's estimate (a few hours each) falls **well within** its maximum work window — e.g., #37's ~2.6 h estimate vs. a ~6.8 h window, #39's ~6.5 h vs. a ~21 h ceiling — so the estimates are consistent with the actual time you had.
+
+---
 
 Prompt engineering took less than 30 seconds, and verification took roughly 2 minutes to read and confirm that my estimates were within the reported range.
 
