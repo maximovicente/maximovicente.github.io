@@ -49,8 +49,7 @@ Based on the git log and Cline session logs, what are the maximum time intervals
 
 **Response:**
 
----
-
+```markdown
 I now have both data sources with real timestamps (git commits + Cline session `started_at`/`ended_at`, all in Hawaii local time). Here's the analysis.
 
 ## Maximum work intervals per issue
@@ -78,8 +77,7 @@ I now have both data sources with real timestamps (git commits + Cline session `
 The Cline sessions **overlap** (one session often spanned multiple days/issues), so the single-commit windows are bounded by *session activity on the commit day*, not by a clean per-issue timer. The multi-commit rows (#22, #32, #62) are the cleanest to cite, since they're pure git spans.
 
 **Citable takeaway:** every issue's estimate (a few hours each) falls **well within** its maximum work window — e.g., #37's ~2.6 h estimate vs. a ~6.8 h window, #39's ~6.5 h vs. a ~21 h ceiling — so the estimates are consistent with the actual time you had.
-
----
+```
 
 Prompt engineering took less than 30 seconds, and verification took roughly 2 minutes to read and confirm that my estimates were within the reported range.
 
