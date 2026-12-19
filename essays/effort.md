@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "Effort Estimation in ICS 314"
+title: "You Can't Git What You Can't Estimate"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-13
 published: true
@@ -12,11 +12,11 @@ labels:
   - ICS 314
 ---
 
-# Blind to the Measurable
+## Blind to the Measurable
 
 Time is a fickle thing, so I tend to avoid relying on it to dictate when and how I work. But alas, it is what governs the business world, which means every programmer will have to deal with timeframes, estimates, and deadlines eventually. In that spirit, I chose to engage in ICS 314's Effort Estimation exercises this fall. Here, I go into detail about how I approached them, and what I found.
 
-# Methodology and Depth
+## Methodology and Depth
 
 I did not estimate effort at the time of any issue's creation, meaning each figure had to be determined retrospectively. Hindsight is 20/20, so I am sure that the errors in my estimates would be greater had I guessed the scale of my work beforehand. Still, there were several tools to ground my choices in:
 - Git history provided several metrics that informed me about the reality of my work, compared to what I thought I had done. Commit counts, diff size, PR scope, and time intervals were all factored into my assessment of effort. 
@@ -27,17 +27,17 @@ I did not estimate effort at the time of any issue's creation, meaning each figu
   
 Because I did not estimate *concretely* in advance, I can only speak of verifiable benefits in retrospect. However, I created a mental map (and therefore a rough timeframe) of each issue before starting work on it, and based on that, I can provide a few examples where a quick estimate would have diverged from a more in-depth analysis of difficulty. Issue [#39](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application/issues/39) had an unexpectedly large, multi-component scope that should have been sliced—I would have assumed ~2-3 hours of work, but the real effort was closer to 7. This is partly because I thought of additional, helpful features (such as the photo lightbox) near the end of my implementation and prompted my agent accordingly, but the code for those components ended up being a lot more involved than I had anticipated. Leaving those additions to new issues would have made the work split between all of my issues more consistent.
 
-# Usefulness and Accuracy
+## Usefulness and Accuracy
 
 Retrospective tracking either informed or helped confirm my understanding of effort in structured projects, depending on the task. Schema issues and decisions like [#11](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application/issues/11), [#37](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application/issues/37), and [#49](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application/issues/49) took longer than UI components (like [#20](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application/issues/20) and [#64](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application/issues/64)) on a per-scope basis. Coding and non-coding effort were also a lot more balanced than expected, suggesting that AI-driven development eases typing effort, but requires more attention to direction and review. Spent effort estimates for coding were generally within 25% of my own (and my team member's) guesses, with non-coding effort deviating up to 40% from expectations, such as with issue [#39](https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application/issues/39).  
 
 My use of AI in RMA development added up to roughly 200 unique prompts and nudges, which is more than I would have guessed when I started using it. In hindsight, this makes sense for a less powerful local agent, which requires more hand-holding and feedback than a frontier model, and thus more prompts. 
 
-# Future Direction
+## Future Direction
 
 While estimating in advance for every single issue in IDPM would likely have been tedious and may have slowed development in the long-run, taking a step back to assess clearly monumental tasks could have accelerated them. So, in future development, I plan to continue with going straight into execution for minor tasks, while planning the structure and time allotment of larger tasks in advance. This will also help split disproportionately large issues into several somewhat independent issues instead of devising rigid, ordered sub-issues as I go.
 
-# AI Use
+## AI Use
 
 After guessing rough estimates, Cline (running a Qwen3.8 27B NVFP4 QAD checkpoint locally at 262K context) was prompted in my local RMA workspace, supplemented with a draft of this essay that included my estimates, to retrieve the issues I worked on across RMA's development using a GitHub MCP server along with local tool calls, determine the upper bound of time spent for each issue, and check the draft of my estimates to refine them. This also helped jog my memory about which issues I spent several days on and why, which aided in accuracy. 
 

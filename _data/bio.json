@@ -5,20 +5,23 @@
     "picture": "https://github.com/maximovicente.png",
     "email": "maximovi@hawaii.edu",
     "website": "https://maximovicente.github.io",
-    "summary": "Computer Science student with a Data Science emphasis, developing since 2015 in JS, Python, and C++. ",
+    "summary": "Computer Science student with a Data Science emphasis (graduating Spring 2027), developing since 2015 in JS, Python, and C++ and pursuing applied AI / ML roles in research and practice.",
     "location": { "address": "", "postalCode": "", "city": "Honolulu", "countryCode": "USA", "region": "Hawaii" },
     "profiles": [
+      { "network": "GitHub", "username": "maximovicente", "url": "https://github.com/maximovicente" },
+      { "network": "LinkedIn", "username": "maximo-vicente", "url": "https://www.linkedin.com/in/maximo-vicente-840ab5433/" }
     ]
   },
   "interests": [
     { "name": "Web Development" },
     { "name": "Big Data Analytics" },
-    { "name": "Neural Network Optimization" }
+    { "name": "Artificial Intelligence" }
   ],
   "skills": [
     {
       "name": "Languages and Frameworks",
-      "keywords": [ "JavaScript", "Python", "TypeScript", "C++" ]
+      "keywords": [ "JavaScript", "TypeScript", "Node.js", "React", "Next.js", "Python", "Vega", "WordPress" ],
+
     }
   ],
   "education": [
@@ -33,7 +36,13 @@
     }
   ],
   "work": [
-  ],
+  { "organization": "Rate-My-Accessibility (ICS 314 team)", "position": "Software Developer",
+    "summary": "Built the auth system, Prisma data layer, validation schemas, seed data, and list/detail pages for a Next.js accessibility rating web app.",
+    "startDate": "2026-11-01", "endDate": "Present" },
+  { "organization": "Department of Earth Sciences at the University of Hawaiʻi at Mānoa", "position": "IT Support Specialist & Student Assistant",
+    "summary": "Maintenance and content management for the departmental website and classroom technology. In 2025, I migrated the website from static Bootstrap to WordPress.",
+    "startDate": "2024-06-01", "endDate": "Present" }
+],
   "volunteer": [
   ],
   "awards": [

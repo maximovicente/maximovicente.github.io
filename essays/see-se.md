@@ -10,21 +10,21 @@ labels:
   - ICS 314
 ---
 
-# Between a Code Block and a Circuit Trace
+## Between a Code Block and a Circuit Trace
 
 As I prepared to apply to university, I was looking to major in Software Engineering. This was a compromise between my upbringing's two predominant interests—programming and electrotechnics. The numerous breadboards lying around my room and the Node.js applications on my computer were colliding in my mind as I contemplated my future. But when I finally chose the University of Hawaiʻi, I discovered no standalone SE degree in their offerings. I was left with a choice between two areas, both of which I held great passion for, but which were ultimately on opposite sides of my major list. In the end, I chose Computer Science, later narrowing my track to Data Science, in pursuit of my fascination with neural networks and AI. That was it, I thought. Having chosen the more conceptual side of computer careers, my encounters with engineering concepts were a thing of the past, and I kept my head down in the textbook pages of algorithms and matrix theory.
 
-# From Proofs to Production
+## From Proofs to Production
 
 But as I tilted my head back up, I saw an old friend on the horizon of my curriculum. Software Engineering was a required course for my major, and I held myself in anticipation as the term neared when I would take ICS 314. I thought I would get to experience a piece of what working toward an SE degree might have looked like, entirely unaware of the mixed bag I was about to unpack over the next 16 weeks. Turns out, there was more to the field than I thought, and in the end, what I learned made me appreciate my chosen major even more. From languages I avoided like the plague in my early dev years, to UI design practices and coding standards, ICS 314 would be an unexpectedly wild ride. While I cannot say that I enjoyed every part of it, particularly the lack of lectures, I acquired some truly essential skills if I am ever to experience large-scale software development in my career, especially in teams.
 
-# Branching Out, Merging In
+## Branching Out, Merging In
 
 Configuration management is a broad discipline of tracking inconstant factors in a software system, such as build settings and drivers, with the aim of demystifying irreproducible errors or inconsistent behaviors across end computers. At the center of CM practices is version control, which serves as the foundation of collaborative software development without the friction of multiple coders editing the same file simultaneously. Whether developing disjoint features that touch overlapping files, or working on different versions and variations of an application, tools of version control like [Git](https://git-scm.com) streamline joint development and enable public contribution to open source software with straightforward conflict resolution.
 
 Despite joining [GitHub](https://github.com) in 2018, I would only begin utilizing version control features by hosting private repos for my projects in early 2025. I would gradually learn the basics of commits, pushes, diffs, and some practices involving branches over the year and a half before taking Software Engineering, but not much more. So, by the time ICS 314 rolled around, I only knew beginner Git commands and version control standards, never having dealt with real collaborative development issues like merge conflicts and poorly timed pull requests. This course was therefore a strong, solid introduction to applying version control in real team-based work, mainly by reason of the difficulties my [Rate My Accessibility (RMA)](https://rate-my-accessibility.github.io/) development team and I encountered. My local workspace would often be several commits behind main, and even when it was up-to-date, overlapping work hours occasionally created unexpected conflicts. This is where my IDE's newfound AI tools would come in and save the day.
 
-# The IDE on Autopilot
+## The IDE on Autopilot
 
 A development environment is the constellation of tools used to combine code writing, editing, compiling, testing, and debugging into a single, well-rounded workspace, often referred to as an Integrated Development Environment (IDE) when united into a consolidated, composite program. Beyond syntax highlighting and import property/method checks, modern IDEs offer almost limitless room for expansion using extensions, plugins, language support packages, alternative compilers and/or kernels, and, most pertinently, integrated version control.
 
@@ -34,7 +34,7 @@ Throughout the term, ICS 314's various exercises and assignments, culminating in
 
 Outside of ICS 314, other courses saw me installing [Colab](https://colab.research.google.com) and [Docker](https://www.docker.com) integrations, as well as language packs and interpreters for data languages like [R](https://www.r-project.org). Toward the end of the semester, I found myself wanting to unify my laptop's and home PC's workspace, so I tried VS Code tunnels, but encountered Out-of-Memory (OOM) errors and sluggish latency. Connecting over SSH improved on these problems to an extent, but did not resolve them entirely. By the end of the semester, I was coding remotely on my home PC's VS Code installation through a Remote Desktop Protocol (RDP) server. 
 
-# Closing the Loop
+## Closing the Loop
 
 As we enter the age of AI-driven software development, I notice that agents appear to enjoy the perks of configuration management and version control just as much as we do, and that goes beyond web apps. Statistical analysis and machine learning in particular are notoriously fragile to irreproducibility, from random seeds, to model hyperparameters, to monstrous dependency trees. So, I look forward to applying these learned concepts in future R and [Python](https://www.python.org) work, not just Node.js or [React](https://react.dev) apps. My now-heavy VS Code setup will carry into that work, rounding off my development environment as a self-contained, partially automated powerhouse of productivity and learning. 
 

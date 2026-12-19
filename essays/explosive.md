@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "AI Use in ICS 314: An Explosive Introduction"
+title: "Late to the Party, Fast on the Ramp: Adopting AI Under Pressure"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-17
 published: true
@@ -93,7 +93,7 @@ Back before agents, in the days of predominantly chat-based LLMs, I would occasi
 
 ### 12. Documenting code
 
-This inevitably overlaps with explaining code, though in a way intended for posterity. AI is already highly skilled at visually structuring websites and apps for human users, so it follows that AI-generated documentation tends to be highly readable as well. This is beneficial especially for new developers or small teams who may not have the knowledge or resources to write sophisticated, thorough documentation, but have all the know-how to masterfully write the code being documented. Personally, I have not written or generated any massive codebases, so my experience with this section's topic extends to the generated `README` section on [my alexandria-notebook fork](https://github.com/maximovicente/alexandria-audiobook-cpp), or AI-written comments in some of my RMA CSS.
+This inevitably overlaps with explaining code, though in a way intended for posterity. AI is already highly skilled at visually structuring websites and apps for human users, so it follows that AI-generated documentation tends to be highly readable as well. This is beneficial especially for new developers or small teams who may not have the knowledge or resources to write sophisticated, thorough documentation, but have all the know-how to masterfully write the code being documented. Personally, I have not written or generated any massive codebases, so my experience with this section's topic extends to the generated `README` section on [my alexandria-audiobook fork](https://github.com/maximovicente/alexandria-audiobook-cpp), or AI-written comments in some of my RMA CSS.
 
 ### 13. Quality assurance
 
@@ -133,4 +133,4 @@ As the term comes to an end and I regain my free time, I plan to expand my local
 
 ## VIII. Conclusion
 
-It was a matter of time before I dove into the world of AI-driven development, and I am glad it happened in the term that I took ICS 314. As I mentioned in [my SE reflection essay](/essays/see-se.html), I initially planned to major in SE when applying to UH, before realizing the standalone SE degrees are not offered. While I have found great enjoyment the conceptual side, Software Engineering remains a core part of my toolset and early introduction to programming. Forcing myself to explore the practical side made me *use* the very technology I plan to study and improve, which ultimately deepened my understanding of it.
+It was a matter of time before I dove into the world of AI-driven development, and I am glad it happened in the term that I took ICS 314. As I mentioned in [my SE reflection essay](/essays/see-se.html), I initially planned to major in SE when applying to UH, before realizing the standalone SE degrees are not offered. While I have found great enjoyment in the conceptual side, Software Engineering remains a core part of my toolset and early introduction to programming. Forcing myself to explore the practical side made me *use* the very technology I plan to study and improve, which ultimately deepened my understanding of it.
